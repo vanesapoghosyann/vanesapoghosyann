@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Vanesa 👋
 
-<!--
-**vanesapoghosyann/vanesapoghosyann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-End Developer.
 
-Here are some ideas to get you started:
+## About Me
+- 🎓 Studying English, French and Communication
+- 💻 Learning Front-End Development
+- ⚛️ Working with HTML, CSS, JavaScript and React
+- 🌍 Interested in localization and digital technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Goals
+- Building my portfolio
+- Creating React projects
+- Looking for internship and junior opportunities
+
+## Technologies
+HTML • CSS • SASS • JavaScript • React • GitHub
+
+## Contact
+LinkedIn: [...](http://linkedin.com/in/vanesa-poghosyan-a818903a4)
+Email: [...](vanesapoghosyan2@gmail.com)
